@@ -94,6 +94,37 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: 'adam-gpt',
+    title: 'ADAM-GPT: Transformer Language Model',
+    tag: 'Deep Learning · NLP Research',
+    tech: [
+      'Python',
+      'PyTorch',
+      'Transformer',
+      'Self-Attention',
+      'NLP',
+      'Tiny Shakespeare',
+    ],
+    points: [
+      'Implemented a decoder-only Transformer language model from scratch, exploring token embeddings, positional information, multi-head self-attention, and feed-forward layers.',
+      'Built a training and validation pipeline using the Tiny Shakespeare corpus for next-token prediction and text generation.',
+      'Configured a compact model with 64-dimensional embeddings, 4 attention heads, 2 Transformer layers, and 0.1 dropout.',
+      'Evaluated training behavior using held-out validation loss and tested autoregressive text generation from input prompts.',
+      'Organized the implementation into reusable modules for model architecture, tokenization, and dataset preparation.',
+    ],
+    diagram: [
+      'Tiny Shakespeare Corpus',
+      'Tokenization & Dataset Preparation',
+      'Token & Positional Embeddings',
+      'Causal Multi-Head Self-Attention',
+      'Feed-Forward Transformer Blocks',
+      'Next-Token Probability Distribution',
+      'Autoregressive Text Generation',
+    ],
+    githubUrl: 'https://github.com/RajeshPhulwaria006/ADAM',
+    note: 'Experimental language model trained from scratch on a small literary corpus. Intended for learning and architecture experiments, not as a production-ready GPT model.',
+  },
+  {
     id: 'triage',
     title: 'Triage — Intelligent Clinical Outpatient Prioritization',
 
