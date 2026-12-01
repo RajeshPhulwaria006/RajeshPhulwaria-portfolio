@@ -285,6 +285,24 @@ export const projects: Project[] = [
 
 export const publication = [
   {
+    title: 'Character-Level vs Byte-Level BPE Tokenization',
+    venue: 'Zenodo · 2026',
+    description:
+      'A comparative case study on Tiny Shakespeare examining character-level and custom byte-level BPE tokenization. The study evaluates vocabulary construction, sequence length, and data preparation, achieving approximately 62.77% training and 60.29% validation sequence-length reduction with a 1,256-token BPE vocabulary.',
+    doi: '10.5281/zenodo.24622406',
+    doiUrl: 'https://doi.org/10.5281/zenodo.24622406',
+    repoUrl: 'https://github.com/RajeshPhulwaria006/ADAM',
+    GradientSteps: [
+      'Research Objective',
+      'Tiny Shakespeare Dataset Preparation',
+      'Character-Level Tokenization',
+      'Custom Byte-Level BPE Implementation',
+      'Vocabulary & Sequence-Length Analysis',
+      'Encode/Decode Validation',
+      'Results, Limitations & Future Work',
+    ]
+  },
+  {
     title:
       'Controlled Gradient-Flow Ablation',
     venue: 'Zenodo · 2026',
@@ -292,8 +310,7 @@ export const publication = [
       'An empirical investigation of controlled gradient-flow interventions in deep neural network training, examining their effects on gradient propagation and optimization behavior.',
     doi: '10.5281/zenodo.24053276',
     doiUrl: 'https://doi.org/10.5281/zenodo.24053276',
-    repoUrl:
-      'https://github.com/RajeshPhulwaria006/Controlled_Gradient-Flow_ablation',
+    repoUrl: 'https://github.com/RajeshPhulwaria006/Controlled_Gradient-Flow_ablation',
     GradientSteps: [
       'Experimental Design',
       'Model & Baseline Setup',
